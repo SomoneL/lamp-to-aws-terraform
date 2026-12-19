@@ -1,0 +1,11 @@
+.DS_Store
+*.pdf
+*.docx
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
